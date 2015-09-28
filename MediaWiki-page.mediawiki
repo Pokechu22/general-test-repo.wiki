@@ -1,0 +1,3 @@
+mediawiki page
+
+Do redirects work here, I wonder.
