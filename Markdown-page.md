@@ -1,1 +1,1 @@
-markdown
+markdown [[ThisIsAnImage.png]] asf
